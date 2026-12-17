@@ -5,3 +5,4 @@ __pycache__/
 support_copilot/.env
 data/support.db
 .pytest_cache/
+.idea/
