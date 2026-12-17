@@ -1,0 +1,4 @@
+google-adk
+pytest
+# optional: use Claude through ADK
+# litellm
