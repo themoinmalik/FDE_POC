@@ -1,4 +1,4 @@
-"""Multi-agent Support Copilot built with Google ADK.
+"""Multi-agent Helpdesk Assistant built with Google ADK.
 
 Run the dev UI from the project root:   adk web
 Pick the model with env vars (see .env.example):  MODEL=gemini-2.5-flash  or  MODEL=anthropic/claude-sonnet-5-5
@@ -48,9 +48,9 @@ action_agent = Agent(
 )
 
 root_agent = Agent(
-    name="support_copilot",
+    name="helpdesk_assistant",
     model=MODEL,
-    description="Customer support copilot that routes to policy, data and action specialists.",
+    description="Customer support helpdesk assistant that routes to policy, data and action specialists.",
     instruction=(
         "You help support agents resolve customer issues. Route: policy questions -> policy_agent; "
         "order/customer facts -> data_agent; refunds or tickets -> action_agent. For a refund "

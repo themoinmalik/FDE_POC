@@ -2,7 +2,7 @@
 
     python -m evals.retrieval_eval
 """
-from support_copilot import rag
+from helpdesk_assistant import rag
 
 CASES = [
     ("Can I return headphones after 20 days?", "refund_policy.md", "Eligibility"),

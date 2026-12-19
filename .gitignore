@@ -2,7 +2,7 @@
 __pycache__/
 *.pyc
 .env
-support_copilot/.env
+helpdesk_assistant/.env
 data/support.db
 .pytest_cache/
 .idea/

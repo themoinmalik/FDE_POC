@@ -1,6 +1,6 @@
 import pytest
 
-from support_copilot import db, rag, tools
+from helpdesk_assistant import db, rag, tools
 
 
 @pytest.fixture(autouse=True)

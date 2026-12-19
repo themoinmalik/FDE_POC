@@ -1,6 +1,6 @@
-# Support Copilot - an FDE learning prototype
+# Helpdesk Assistant - an FDE learning prototype
 
-A multi-agent customer-support copilot covering **Gen AI, RAG, agents and Google ADK** end to end.
+A multi-agent customer-support helpdesk assistant covering **Gen AI, RAG, agents and Google ADK** end to end.
 
 ```
 support agent's question
@@ -15,7 +15,7 @@ support agent's question
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-copy .env.example support_copilot\.env     # then add your API key
+copy .env.example helpdesk_assistant\.env     # then add your API key
 ```
 
 ## Run
@@ -23,7 +23,7 @@ copy .env.example support_copilot\.env     # then add your API key
 |---|---|---|
 | Tests (tools, SQL safety, RAG) | `.\.venv\Scripts\python.exe -m pytest -q` | No |
 | Retrieval eval | `.\.venv\Scripts\python.exe -m evals.retrieval_eval` | No |
-| Agent dev UI | `.\.venv\Scripts\adk.exe web` (open the URL, pick `support_copilot`) | Yes |
+| Agent dev UI | `.\.venv\Scripts\adk.exe web` (open the URL, pick `helpdesk_assistant`) | Yes |
 
 Try in the UI: *"Customer Rahul wants a refund on order 1003, it is faulty. What do we do?"*
 Expected flow: data_agent fetches the order, policy_agent cites the refund limits,
