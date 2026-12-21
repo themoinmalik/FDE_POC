@@ -11,6 +11,22 @@ support agent's question
      `-- action_agent  -> draft_refund (approval tiers), create_ticket
 ```
 
+### Agent graph (as shown in `adk web`)
+
+![Agent graph: helpdesk_assistant routes to policy_agent, data_agent and action_agent, each with its tools](docs/agent-graph.png)
+
+This is the live graph from the `adk web` UI. Solid arrows are delegation between agents,
+dashed arrows are the tools each agent can call. Highlighted nodes show the path taken for the
+current request. Here `helpdesk_assistant` handed the request to `data_agent`, which called
+`run_sql_query`.
+
+| Node | Role | Tools |
+|---|---|---|
+| `helpdesk_assistant` | Root agent. Routes each request to a specialist and writes the final reply. | none (delegates only) |
+| `policy_agent` | Answers policy questions from retrieved passages, with citations (RAG). | `search_policy_docs` |
+| `data_agent` | Looks up customers, orders and tickets in the SQLite database. | `get_order`, `run_sql_query` |
+| `action_agent` | Drafts refunds (with approval tiers) and creates escalation tickets. | `draft_refund`, `create_ticket` |
+
 ## Setup
 ```powershell
 python -m venv .venv

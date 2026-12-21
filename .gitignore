@@ -6,3 +6,4 @@ helpdesk_assistant/.env
 data/support.db
 .pytest_cache/
 .idea/
+.adk/
